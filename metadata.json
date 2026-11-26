@@ -1,0 +1,6 @@
+{
+  "name": "Anju Bajaranji Cal",
+  "description": "A modern dark glassmorphism calculator with scientific math, utility calculators, synthesized sound feedback, local history, and subscription management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
